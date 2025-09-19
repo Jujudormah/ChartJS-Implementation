@@ -1,0 +1,36 @@
+/* 
+Notes: We now have a canvas inside div (with both having ID's of their own)
+    1. Clearly this needs to be iterated based on dataSet length.
+    2. Through each iteration, they need to have dynamic ID's.
+    createElement(locaName, options)
+    let div = document.createElement('div');
+    let canvas = document.createElement('canvas');
+
+    stop, first need to work on array before working on displaying the chart.
+
+More Notes: Add script sources in the order of dependency. If not done correctly, it can lead to bugs or just straight failure.
+        Example: script 1 (Base script should be called first)
+                 script 2 (script 2 which depends on script 1)
+                 script 3 (script 3 which depends on script 2)
+*/
+
+//Conclusion:
+//  1. I have my canvas selector, 3 arrays which are A set of Data, strings, and options.
+// 	2. (assume I don't know how big the arrays are)
+// 	3. I need a way to create each chart and cycle through each array. (For loop maybe)
+// 		a. We do a for loop to cycle through each chart creation based
+// 			On the length of the data. This also inserts each dataset based on Index
+// 		b. My ID will be based on each iteration (i.e. myChart0, myChart1, etc)
+//              1.Think could be done AFTER created the chart first.
+//              2.So on current index, change/create id for that chart.
+// Display newly created chart into html body.
+
+//I pickup Where i left off: 
+///////////////////////////////////////////////////////////////////////////////////////////
+//Previous Problems:
+
+//PROBLEM: Not making new div through each iteration.
+//Solution: Variables need to be declared inside the loop. That way each iteration
+//          gets a new div AND canvas element.
+//What I did wrong: What i was doing is declaring outside. making it so that I'm only
+//                  changing that single element and not creating a new one each loop.
