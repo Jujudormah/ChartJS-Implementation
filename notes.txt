@@ -6,8 +6,6 @@ Notes: We now have a canvas inside div (with both having ID's of their own)
     let div = document.createElement('div');
     let canvas = document.createElement('canvas');
 
-    stop, first need to work on array before working on displaying the chart.
-
 More Notes: Add script sources in the order of dependency. If not done correctly, it can lead to bugs or just straight failure.
         Example: script 1 (Base script should be called first)
                  script 2 (script 2 which depends on script 1)
@@ -25,7 +23,6 @@ More Notes: Add script sources in the order of dependency. If not done correctly
 //              2.So on current index, change/create id for that chart.
 // Display newly created chart into html body.
 
-//I pickup Where i left off: 
 ///////////////////////////////////////////////////////////////////////////////////////////
 //Previous Problems:
 
